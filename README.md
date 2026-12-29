@@ -1,3 +1,5 @@
+![FurnishUp, achetez et vendez vos meubles en ligne](docs/banniere.png)
+
 # FurnishUp
 
 Application web e-commerce dédiée au mobilier. Les utilisateurs achètent des meubles, mettent les leurs en vente et suivent leurs commandes. Un administrateur valide les annonces et pilote l'activité depuis un tableau de bord.
