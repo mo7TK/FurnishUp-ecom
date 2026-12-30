@@ -4,6 +4,8 @@
 
 Application web e-commerce dédiée au mobilier. Les utilisateurs achètent des meubles, mettent les leurs en vente et suivent leurs commandes. Un administrateur valide les annonces et pilote l'activité depuis un tableau de bord.
 
+Ce projet a été réalisé en 2024 dans le cadre d'un projet universitaire.
+
 ## Fonctionnalités
 
 **Acheteurs**
@@ -109,7 +111,7 @@ npm test
 
 ## Équipe
 
-Projet universitaire réalisé par :
+Projet universitaire réalisé en 2024 par :
 
 - Mohammed Trad Khodja
 - Rima Smail
